@@ -368,6 +368,35 @@ próprio idioma.
 > é somente-leitura. O arraste do `.msix` é sempre manual — o resto do envio
 > não é.
 
+### Envio da 1.2.0 do app — barra de captura
+
+Só o app do Windows; a extensão continua na 1.1.2. As 11 chaves novas em
+`extension/_locales` são do app (descrição "Desktop app only") e não pedem
+versão nova da extensão. O recurso está no commit `ba73cc4` e o plano em
+`docs/roadmap-app-barra-captura.md`.
+
+| Pacote | Observação |
+|---|---|
+| `app/snaplocal-1.2.0.0.msix` (Microsoft Store) | `make-msix.py` **sem** `--sign`; identidade `Peiterc.Snaplocal`, não reproduzível byte a byte |
+
+- **Microsoft Store — "Novidades nesta versão"**: desta vez cada uma das 11
+  fichas levou o texto no próprio idioma, com os nomes que o Windows usa
+  naquele idioma para a Ferramenta de Captura e a Área de Trabalho Remota.
+  Inglês e português do Brasil:
+
+```
+New: capture bar, similar to the Snipping Tool. Open SnapLocal from the Start menu to show it, and capture an Area, a Window or a whole Screen with one click, with an optional 3, 5 or 10 second delay. It can stay open on any monitor, remembers its position and can be kept on top — useful when the tray icon or the keyboard shortcut is out of reach, such as with Remote Desktop in full screen.
+Fixed: opening SnapLocal while it was already running started a second copy. It now brings up the capture bar.
+```
+
+```
+Novo: barra de captura, parecida com a Ferramenta de Captura. Abra o SnapLocal pelo menu Iniciar para mostrá-la e capture uma Área, uma Janela ou a Tela inteira com um clique, com atraso opcional de 3, 5 ou 10 segundos. Ela pode ficar aberta em qualquer monitor, lembra onde estava e pode ficar sempre por cima — útil quando o ícone da bandeja ou o atalho de teclado não estão ao alcance, como na Área de Trabalho Remota em tela cheia.
+Corrigido: abrir o SnapLocal com ele já aberto iniciava uma segunda cópia. Agora ele mostra a barra de captura.
+```
+
+- **Capturas da ficha**: as três de sempre, sem uma da barra. Trocar exige 11
+  fichas × imagem nova; fica para um envio em que valha a pena.
+
 ### Envio da 1.1.2 — cursor visível e blur firme na borda
 
 | Pacote | SHA-256 |
@@ -542,10 +571,11 @@ GPL-3.0 - https://github.com/Peiterc/snaplocal
 
 | Versão | Loja | Enviada | Situação |
 |---|---|---|---|
+| 1.2.0 (app) | Microsoft Store | 11/12/2026 | **em certificação** — envio 7: pacote `1.2.0.0` arrastado pelo autor e validado (o `1.1.2.0` saiu sozinho ao salvar, por ter versão menor para os mesmos clientes); "Novidades" no idioma de cada uma das 11 fichas, conferidas depois de salvar; o resto inalterado. Publica assim que passar. Barra de captura (Área, Janela, Tela, atraso) e instância única |
 | 1.1.2 | Chrome Web Store | 20/11/2026 | **em análise** — enviada pelo autor no painel, depois de cancelar a análise da 1.1.1 (a 1.1.2 a contém). Cursor visível e blur firme na borda; mesmas permissões |
 | 1.1.2 | Firefox AMO | 20/11/2026 | **aguardando análise** — cursor visível e blur firme na borda. Validada sem erros (3 avisos, os de sempre), só Firefox desktop. Notas da versão e ao revisor na descrição; o fluxo de novo pulou o código-fonte e o pediu depois do "Submit Version", e o `snaplocal-source-1.1.2.zip` foi junto. Conferido em "Gerenciar versão": notas e código-fonte salvos |
 | 1.1.2 | Edge Add-ons | 20/11/2026 | **em análise** ("In review", até 7 dias úteis) — enviada no lugar da 1.1.1, cuja análise foi cancelada (o cancelamento abre uma caixa de confirmação do navegador, que o autor respondeu, e leva uns minutos até o envio voltar a rascunho). Pacote verificado com as mesmas permissões e 11 idiomas; "testadores não precisam de credenciais", sem nota |
-| 1.1.2 (app) | Microsoft Store | — | **preparada** em 19/11/2026, não enviada. Pacote `1.1.2.0` (vem da 1.1.0) |
+| 1.1.2 (app) | Microsoft Store | 20/11/2026 | **publicada** — envio 6, enviado pelo autor; o envio 7 partiu dele com o pacote `1.1.2.0` (conferido em 11/12/2026 no Partner Center) |
 | 1.1.1 | Chrome Web Store | 19/11/2026 | **substituída pela 1.1.2** — análise cancelada em 20/11/2026 — enviada pelo autor no painel (o Chrome não deixa extensões operarem a Web Store, nem o Claude in Chrome). Corrige a captura de página inteira em páginas longas: o editor não abria quando a imagem passava dos 10 MB do `storage.session`. Mesmas permissões da 1.1.0 |
 | 1.1.0 | Chrome Web Store | 13/11/2026 | **publicada** — conferida pelo endpoint de atualização do Chrome, que serve `..._1_1_0_0.crx`. Justificativa da permissão opcional `clipboardRead` na aba Privacidade |
 | 1.1.1 | Firefox AMO | 19/11/2026 | **aprovada** (vista como "Listed Version" no painel em 20/11/2026) — correção da página inteira em páginas longas. Validada sem erros (3 avisos, os de sempre do `data_collection_permissions`), só Firefox desktop. Notas da versão e ao revisor no próprio envio; desta vez o fluxo passou pela etapa do código-fonte depois da descrição, e o `snaplocal-source-1.1.1.zip` foi junto |
