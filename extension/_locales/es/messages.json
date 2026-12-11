@@ -568,5 +568,38 @@
   "tray_clipboard": {
     "message": "Editar imagen del portapapeles",
     "description": "Desktop app tray menu item; enabled only when an image is on the clipboard."
+  },
+  "tray_bar": {
+    "message": "Abrir barra de captura"
+  },
+  "bar_area": {
+    "message": "Área"
+  },
+  "bar_window": {
+    "message": "Ventana"
+  },
+  "bar_screen": {
+    "message": "Pantalla"
+  },
+  "bar_delay": {
+    "message": "Retardo antes de capturar"
+  },
+  "bar_delay_none": {
+    "message": "Sin retardo"
+  },
+  "bar_pin": {
+    "message": "Mantener encima de las demás ventanas"
+  },
+  "hint_area": {
+    "message": "Arrastra para seleccionar un área"
+  },
+  "hint_window": {
+    "message": "Haz clic en una ventana para capturarla, o arrastra un área"
+  },
+  "hint_screen": {
+    "message": "Haz clic en una pantalla para capturarla"
+  },
+  "hint_cancel": {
+    "message": "Esc para cancelar"
   }
 }

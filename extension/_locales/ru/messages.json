@@ -568,5 +568,38 @@
   "tray_clipboard": {
     "message": "Изменить изображение из буфера обмена",
     "description": "Desktop app tray menu item; enabled only when an image is on the clipboard."
+  },
+  "tray_bar": {
+    "message": "Открыть панель снимков"
+  },
+  "bar_area": {
+    "message": "Область"
+  },
+  "bar_window": {
+    "message": "Окно"
+  },
+  "bar_screen": {
+    "message": "Экран"
+  },
+  "bar_delay": {
+    "message": "Задержка перед снимком"
+  },
+  "bar_delay_none": {
+    "message": "Без задержки"
+  },
+  "bar_pin": {
+    "message": "Поверх других окон"
+  },
+  "hint_area": {
+    "message": "Перетащите, чтобы выделить область"
+  },
+  "hint_window": {
+    "message": "Щёлкните окно, чтобы снять его, или выделите область"
+  },
+  "hint_screen": {
+    "message": "Щёлкните экран, чтобы снять его"
+  },
+  "hint_cancel": {
+    "message": "Esc — отмена"
   }
 }

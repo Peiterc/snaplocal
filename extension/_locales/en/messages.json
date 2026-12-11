@@ -730,5 +730,49 @@
   "tray_clipboard": {
     "message": "Edit image from clipboard",
     "description": "Desktop app tray menu item; enabled only when an image is on the clipboard."
+  },
+  "tray_bar": {
+    "message": "Open capture bar",
+    "description": "Desktop app only: tray menu item that opens the capture bar."
+  },
+  "bar_area": {
+    "message": "Area",
+    "description": "Desktop app only: capture bar button. Drag to select an area. Keep it short."
+  },
+  "bar_window": {
+    "message": "Window",
+    "description": "Desktop app only: capture bar button. Click a window to capture it. Keep it short."
+  },
+  "bar_screen": {
+    "message": "Screen",
+    "description": "Desktop app only: capture bar button. Click a monitor to capture it. Keep it short."
+  },
+  "bar_delay": {
+    "message": "Delay before capturing",
+    "description": "Desktop app only: tooltip of the capture bar's delay button."
+  },
+  "bar_delay_none": {
+    "message": "No delay",
+    "description": "Desktop app only: capture bar delay option for an immediate capture. Keep it short."
+  },
+  "bar_pin": {
+    "message": "Keep on top of other windows",
+    "description": "Desktop app only: tooltip of the capture bar's pin button."
+  },
+  "hint_area": {
+    "message": "Drag to select an area",
+    "description": "Desktop app only: instruction shown over the frozen screen in Area mode."
+  },
+  "hint_window": {
+    "message": "Click a window to capture it, or drag an area",
+    "description": "Desktop app only: instruction shown over the frozen screen in Window mode."
+  },
+  "hint_screen": {
+    "message": "Click a screen to capture it",
+    "description": "Desktop app only: instruction shown over the frozen screen in Screen mode."
+  },
+  "hint_cancel": {
+    "message": "Esc to cancel",
+    "description": "Desktop app only: shown next to the capture instruction."
   }
 }

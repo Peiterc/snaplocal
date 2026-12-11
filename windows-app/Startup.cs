@@ -38,7 +38,35 @@ static class Startup
         }
     }
 
+    /// <summary>O argumento que a chave Run passa: "subiu com o Windows".</summary>
+    public const string TrayArgument = "--tray";
+
     public static bool Enabled => Packaged ? TaskEnabled() : RegistryEnabled();
+
+    /// <summary>
+    /// Se o app foi aberto pelo início com o Windows, e não por alguém
+    /// clicando no ícone. Muda o que aparece: no início, só a bandeja (e a
+    /// barra, se estava aberta quando o Windows desligou); pelo ícone, a barra.
+    ///
+    /// A StartupTask do pacote não passa argumentos, então ali quem responde é
+    /// o próprio Windows, pelo tipo de ativação. Fora do pacote, é o argumento
+    /// que a chave Run grava.
+    /// </summary>
+    public static bool LaunchedAtLogon(string[] args)
+    {
+        if (args.Contains(TrayArgument)) return true;
+        if (!Packaged) return false;
+        try
+        {
+            var activated = Windows.ApplicationModel.AppInstance.GetActivatedEventArgs();
+            return activated?.Kind == Windows.ApplicationModel.Activation.ActivationKind.StartupTask;
+        }
+        catch (Exception error)
+        {
+            Log.Write($"startup: tipo de ativacao indisponivel: {error.Message}");
+            return false;
+        }
+    }
 
     public static bool Set(bool enabled) => Packaged ? SetTask(enabled) : SetRegistry(enabled);
 
@@ -102,7 +130,7 @@ static class Startup
         {
             using RegistryKey run = Registry.CurrentUser.CreateSubKey(Key);
             if (enabled)
-                run.SetValue(Name, $"\"{Environment.ProcessPath}\"");
+                run.SetValue(Name, $"\"{Environment.ProcessPath}\" {TrayArgument}");
             else
                 run.DeleteValue(Name, throwOnMissingValue: false);
             return true;

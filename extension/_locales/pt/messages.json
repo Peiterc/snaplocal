@@ -568,5 +568,38 @@
   "tray_clipboard": {
     "message": "Editar imagem da área de transferência",
     "description": "Desktop app tray menu item; enabled only when an image is on the clipboard."
+  },
+  "tray_bar": {
+    "message": "Abrir barra de captura"
+  },
+  "bar_area": {
+    "message": "Área"
+  },
+  "bar_window": {
+    "message": "Janela"
+  },
+  "bar_screen": {
+    "message": "Ecrã"
+  },
+  "bar_delay": {
+    "message": "Temporização antes da captura"
+  },
+  "bar_delay_none": {
+    "message": "Sem temporização"
+  },
+  "bar_pin": {
+    "message": "Manter por cima das outras janelas"
+  },
+  "hint_area": {
+    "message": "Arraste para selecionar uma área"
+  },
+  "hint_window": {
+    "message": "Clique numa janela para a capturar, ou arraste uma área"
+  },
+  "hint_screen": {
+    "message": "Clique num ecrã para o capturar"
+  },
+  "hint_cancel": {
+    "message": "Esc para cancelar"
   }
 }

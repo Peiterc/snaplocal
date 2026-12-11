@@ -568,5 +568,38 @@
   "tray_clipboard": {
     "message": "Modifier l'image du presse-papiers",
     "description": "Desktop app tray menu item; enabled only when an image is on the clipboard."
+  },
+  "tray_bar": {
+    "message": "Ouvrir la barre de capture"
+  },
+  "bar_area": {
+    "message": "Zone"
+  },
+  "bar_window": {
+    "message": "Fenêtre"
+  },
+  "bar_screen": {
+    "message": "Écran"
+  },
+  "bar_delay": {
+    "message": "Délai avant la capture"
+  },
+  "bar_delay_none": {
+    "message": "Sans délai"
+  },
+  "bar_pin": {
+    "message": "Garder au-dessus des autres fenêtres"
+  },
+  "hint_area": {
+    "message": "Faites glisser pour sélectionner une zone"
+  },
+  "hint_window": {
+    "message": "Cliquez sur une fenêtre pour la capturer, ou faites glisser une zone"
+  },
+  "hint_screen": {
+    "message": "Cliquez sur un écran pour le capturer"
+  },
+  "hint_cancel": {
+    "message": "Échap pour annuler"
   }
 }

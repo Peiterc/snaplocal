@@ -568,5 +568,38 @@
   "tray_clipboard": {
     "message": "Panodaki görüntüyü düzenle",
     "description": "Desktop app tray menu item; enabled only when an image is on the clipboard."
+  },
+  "tray_bar": {
+    "message": "Yakalama çubuğunu aç"
+  },
+  "bar_area": {
+    "message": "Alan"
+  },
+  "bar_window": {
+    "message": "Pencere"
+  },
+  "bar_screen": {
+    "message": "Ekran"
+  },
+  "bar_delay": {
+    "message": "Yakalamadan önce gecikme"
+  },
+  "bar_delay_none": {
+    "message": "Gecikme yok"
+  },
+  "bar_pin": {
+    "message": "Diğer pencerelerin üstünde tut"
+  },
+  "hint_area": {
+    "message": "Bir alan seçmek için sürükleyin"
+  },
+  "hint_window": {
+    "message": "Yakalamak için bir pencereye tıklayın veya bir alan sürükleyin"
+  },
+  "hint_screen": {
+    "message": "Yakalamak için bir ekrana tıklayın"
+  },
+  "hint_cancel": {
+    "message": "İptal için Esc"
   }
 }

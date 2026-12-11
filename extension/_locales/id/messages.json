@@ -568,5 +568,38 @@
   "tray_clipboard": {
     "message": "Edit gambar dari papan klip",
     "description": "Desktop app tray menu item; enabled only when an image is on the clipboard."
+  },
+  "tray_bar": {
+    "message": "Buka bilah tangkapan"
+  },
+  "bar_area": {
+    "message": "Area"
+  },
+  "bar_window": {
+    "message": "Jendela"
+  },
+  "bar_screen": {
+    "message": "Layar"
+  },
+  "bar_delay": {
+    "message": "Jeda sebelum menangkap"
+  },
+  "bar_delay_none": {
+    "message": "Tanpa jeda"
+  },
+  "bar_pin": {
+    "message": "Tetap di atas jendela lain"
+  },
+  "hint_area": {
+    "message": "Seret untuk memilih area"
+  },
+  "hint_window": {
+    "message": "Klik jendela untuk menangkapnya, atau seret area"
+  },
+  "hint_screen": {
+    "message": "Klik layar untuk menangkapnya"
+  },
+  "hint_cancel": {
+    "message": "Esc untuk membatalkan"
   }
 }

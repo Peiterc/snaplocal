@@ -146,7 +146,9 @@ static class Program
         // Relata os textos do menu da bandeja no idioma configurado.
         if (args.Length >= 1 && args[0] == "--selftest-tray")
         {
-            foreach (string key in new[] { "ctx_area", "tray_screen", "tray_clipboard", "options_title", "tray_exit" })
+            foreach (string key in new[] { "tray_bar", "ctx_area", "tray_screen", "tray_clipboard", "options_title", "tray_exit",
+                                           "bar_area", "bar_window", "bar_screen", "bar_delay_none", "bar_pin",
+                                           "hint_area", "hint_window", "hint_screen", "hint_cancel" })
                 Log.Write($"{key}: {Strings.Get(key)}");
             return;
         }
@@ -220,7 +222,35 @@ static class Program
             return;
         }
 
-        Application.Run(new TrayContext());
+        // A barra sozinha, sem bandeja nem atalho: para fotografar e conferir o
+        // desenho. Os botões não fazem nada aqui.
+        if (args.Length >= 1 && args[0] == "--shot-bar")
+        {
+            Application.Run(new CaptureBar());
+            return;
+        }
+
+        // Um SnapLocal por usuário. O segundo processo — um clique no ícone
+        // com o app já rodando — só pede ao primeiro que mostre a barra, e sai.
+        bool atLogon = Startup.LaunchedAtLogon(args);
+        using var instance = new SingleInstance();
+        if (!instance.IsFirst)
+        {
+            Log.Write($"instancia: ja aberta; {(atLogon ? "inicio com o Windows, nada a fazer" : "pedindo a barra")}");
+            if (!atLogon) SingleInstance.SignalShowBar();
+            return;
+        }
+
+        bool barWasOpen = Settings.All()["barOpen"]?.GetValue<bool>() ?? false;
+        Log.Write($"inicio: {(atLogon ? "com o Windows" : "pelo icone")}, barra aberta antes: {barWasOpen}");
+
+        // A escuta do segundo processo entrega o pedido na thread da
+        // interface, e para isso precisa do contexto do WinForms já instalado:
+        // a bandeja não cria nenhum Control, que é quem o instalaria sozinho.
+        SynchronizationContext.SetSynchronizationContext(new WindowsFormsSynchronizationContext());
+        var tray = new TrayContext(showBar: !atLogon || barWasOpen);
+        instance.Listen(tray.ShowBar);
+        Application.Run(tray);
     }
 
     /// <summary>

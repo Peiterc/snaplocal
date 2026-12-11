@@ -568,5 +568,38 @@
   "tray_clipboard": {
     "message": "Edytuj obraz ze schowka",
     "description": "Desktop app tray menu item; enabled only when an image is on the clipboard."
+  },
+  "tray_bar": {
+    "message": "Otwórz pasek zrzutów"
+  },
+  "bar_area": {
+    "message": "Obszar"
+  },
+  "bar_window": {
+    "message": "Okno"
+  },
+  "bar_screen": {
+    "message": "Ekran"
+  },
+  "bar_delay": {
+    "message": "Opóźnienie przed zrzutem"
+  },
+  "bar_delay_none": {
+    "message": "Bez opóźnienia"
+  },
+  "bar_pin": {
+    "message": "Zawsze na wierzchu"
+  },
+  "hint_area": {
+    "message": "Przeciągnij, aby zaznaczyć obszar"
+  },
+  "hint_window": {
+    "message": "Kliknij okno, aby je uchwycić, lub przeciągnij obszar"
+  },
+  "hint_screen": {
+    "message": "Kliknij ekran, aby go uchwycić"
+  },
+  "hint_cancel": {
+    "message": "Esc, aby anulować"
   }
 }

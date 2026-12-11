@@ -568,5 +568,38 @@
   "tray_clipboard": {
     "message": "Bild aus der Zwischenablage bearbeiten",
     "description": "Desktop app tray menu item; enabled only when an image is on the clipboard."
+  },
+  "tray_bar": {
+    "message": "Aufnahmeleiste öffnen"
+  },
+  "bar_area": {
+    "message": "Bereich"
+  },
+  "bar_window": {
+    "message": "Fenster"
+  },
+  "bar_screen": {
+    "message": "Bildschirm"
+  },
+  "bar_delay": {
+    "message": "Verzögerung vor der Aufnahme"
+  },
+  "bar_delay_none": {
+    "message": "Sofort"
+  },
+  "bar_pin": {
+    "message": "Immer im Vordergrund"
+  },
+  "hint_area": {
+    "message": "Ziehen Sie, um einen Bereich auszuwählen"
+  },
+  "hint_window": {
+    "message": "Klicken Sie auf ein Fenster, um es aufzunehmen, oder ziehen Sie einen Bereich"
+  },
+  "hint_screen": {
+    "message": "Klicken Sie auf einen Bildschirm, um ihn aufzunehmen"
+  },
+  "hint_cancel": {
+    "message": "Esc zum Abbrechen"
   }
 }

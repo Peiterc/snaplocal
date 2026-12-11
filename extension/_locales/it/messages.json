@@ -568,5 +568,38 @@
   "tray_clipboard": {
     "message": "Modifica l'immagine dagli appunti",
     "description": "Desktop app tray menu item; enabled only when an image is on the clipboard."
+  },
+  "tray_bar": {
+    "message": "Apri la barra di cattura"
+  },
+  "bar_area": {
+    "message": "Area"
+  },
+  "bar_window": {
+    "message": "Finestra"
+  },
+  "bar_screen": {
+    "message": "Schermo"
+  },
+  "bar_delay": {
+    "message": "Ritardo prima della cattura"
+  },
+  "bar_delay_none": {
+    "message": "Nessun ritardo"
+  },
+  "bar_pin": {
+    "message": "Mantieni sopra le altre finestre"
+  },
+  "hint_area": {
+    "message": "Trascina per selezionare un'area"
+  },
+  "hint_window": {
+    "message": "Fai clic su una finestra per catturarla, o trascina un'area"
+  },
+  "hint_screen": {
+    "message": "Fai clic su uno schermo per catturarlo"
+  },
+  "hint_cancel": {
+    "message": "Esc per annullare"
   }
 }
